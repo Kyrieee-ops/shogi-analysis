@@ -1,0 +1,31 @@
+# ローカルの作業ディレクトリ (.terraform)
+# 初期化時にダウンロードされるプロバイダやモジュールが含まれるため不要です
+.terraform/
+
+# Git Hub Copilot関連
+.github/
+
+# Terraform関連ファイル (State files)
+*.tfstate
+*.tfstate.*
+
+# ログ関連
+*.log
+
+
+# 変数定義ファイル (tfvars)
+# 個別の環境設定や機密情報を含むため、基本的には除外します
+# (チームで共有するテンプレート等は除外しない場合もあります)
+*.tfvars
+*.tfvars.json
+
+# 実行プランの出力ファイル
+# terraform plan -out=FILE で作成した一時ファイル
+terraform.tfplan
+
+# # Lambda関連
+# lambda_function.zip
+
+# 環境変数
+.env
+.env.local
